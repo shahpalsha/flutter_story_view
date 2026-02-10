@@ -40,7 +40,7 @@ Add this to your pubspec.yaml:
 dependencies:
   flutter_story_view:
     git:
-      url: https://github.com/yourusername/flutter_story_view.git
+      url: https://github.com/Excelsior-Technologies-Community/flutter_story_view/tree/stage
 ```
 then run:
 ```
